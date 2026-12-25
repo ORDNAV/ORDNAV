@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Gero 👋</h1>
 
 <p align="center">
-  <em>Building at the intersection of physics, machine learning, and real-world systems.</em>
+  <em>CTO @ Acabados Iberana · 3D digital twins, CAD engines, and machine learning.</em>
 </p>
 
 <p align="center">
@@ -15,38 +15,62 @@
 
 ### 🧭 About
 
-I'm a researcher and engineer who likes taking ideas all the way down — from the
-math and physics, through the model, to hardware and shipped software. My work
-spans **3D digital twins**, **physics-informed machine learning**, **quantum
-dynamics**, **network security**, and **geospatial systems**. I care about rigor *and* about things
-that actually run in the field.
+I'm **CTO at [Acabados Iberana](https://iberana.com)**, where I lead **MatPro3D**: a native-3D platform for the full life
+cycle of a building project (design, supplier catalog, sales, construction tracking, and maintenance), developed jointly
+by Acabados Iberana and me.
+
+I'm a researcher and engineer who takes ideas all the way down: from the math and physics, through the model, to hardware
+and shipped software. My work spans **3D CAD and graphics engines**, **digital twins**, **LiDAR and sensor fusion**,
+**physics-informed machine learning**, and **neuromorphic engineering**. I care about rigor *and* about things that
+actually run in the field.
 
 ### 🔬 What I'm working on
 
+**Industrial**
+
 | Project | What it is |
 |--------|------------|
-| [**quantum-ml-pinn**](https://github.com/ORDNAV/quantum-ml-pinn) | Physics-informed neural approaches to quantum dynamics — solving the time-dependent Schrödinger equation and studying where learned solvers meet classical integration. |
-| [**math-physics-notes**](https://github.com/ORDNAV/math-physics-notes) | Self-study courses & notes: proof techniques, groups & Lie theory, and variational methods for intelligent systems. |
-| [**tufutfem-mx**](https://github.com/ORDNAV/tufutfem-mx) | A web platform for Mexican women's football (Liga MX Femenil) — hardened Node/Express backend behind Caddy. |
-| [**cluster-guide**](https://github.com/ORDNAV/cluster-guide) | A practical guide to building a 3-node home compute cluster. |
+| **MatPro3D** · with [Acabados Iberana](https://iberana.com) | Native-3D platform for building projects: one 3D model to design, sell, build, and maintain, with dimensions, quantities, and plans derived from it. In development; code is private. |
+| **3D digital twin platform** | Construction, product, and infrastructure twins that ship as a single offline HTML viewer. Preprint developed; code is private. |
+| **LiDAR + GNSS suite for UAV** | Coupled Trimble Applanix GNSS + Hesai LiDAR prototype for real-time point clouds, from mounting and calibration to the data pipeline. |
+| **Neural surface reconstruction** | NVIDIA NKSR pipelines on industrial LiDAR point clouds of up to 191M points, chunked for datasets beyond standard memory limits. |
+| **LSTM climate model + IoT** | Temperature forecasting on climate series since 1950, driving a LoRa / Raspberry Pi actuation network. Preprint developed. |
 
-*Also working privately on a 3D digital twin platform (construction, product, and infrastructure viewers that ship as a single offline HTML file), LiDAR load-volume measurement, cadastral valuation ML, and a Raspberry Pi network-security node.*
+**Research**
+
+| Project | What it is |
+|--------|------------|
+| **Native-3D CAD graphics engine** · with [Acabados Iberana](https://iberana.com) | Geometric kernel behind MatPro3D: exact predicates, certified clash detection, and dimensions with guaranteed error bounds, combining topology, differential geometry, and computational geometry, with machine-checked proofs in Lean 4 + Mathlib. Preprint developed; confidential. |
+| **Neuromorphic digital twins** | Neuron models and spiking networks on a physics simulation engine (JAX, Diffrax, Equinox) for cyber-physical twins. Preprint developed. |
+| [**quantum-ml-pinn**](https://github.com/ORDNAV/quantum-ml-pinn) | Physics-informed neural approaches to quantum dynamics: solving the time-dependent Schrödinger equation and studying where learned solvers meet classical integration. |
+| **Load volumetry with 2D LiDAR and optical flow** | Own system to measure dump-truck load volume with a 2D LiDAR and an infrared camera, simulated in ROS2. Design and simulation stage; preprint developed. |
+
+**Open repositories**
+
+| Repository | What it is |
+|--------|------------|
+| [**math-physics-notes**](https://github.com/ORDNAV/math-physics-notes) | Courses and notes, including the interactive course *Harness Engineering and GPU Computing* (23 modules, 10 labs), plus proof techniques, groups and Lie theory, and variational methods. |
+| [**tufutfem-mx**](https://github.com/ORDNAV/tufutfem-mx) | [Site](https://ordnav.github.io/tufutfem-mx/) for Mexican women's football (Liga MX Femenil): static page on GitHub Pages with news, fixtures, and standings rebuilt on a schedule from free sources. |
+| [**cluster-guide**](https://github.com/ORDNAV/cluster-guide) | A practical guide to building a 3-node home compute cluster. |
 
 ### 🛠️ Tech I reach for
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white)
 ![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
+![JAX](https://img.shields.io/badge/-JAX-5E35B1?style=flat)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Lean 4](https://img.shields.io/badge/-Lean%204-1F3A5F?style=flat)
+![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=flat&logo=ros&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat&logo=latex&logoColor=white)
 ![C](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?style=flat&logo=c&logoColor=white)
 
 ### 🧪 Interests
-Digital twins · Neuromorphic Engineering · Physics-informed ML · quantum computing · statistical physics (KPZ, percolation, random fields) · IDS/network security · LiDAR & computer vision · edge computing.
+3D CAD and graphics engines · digital twins · neuromorphic engineering · formal verification (Lean 4) · physics-informed ML · quantum computing · statistical physics (KPZ, percolation, random fields) · IDS/network security · LiDAR & computer vision · edge computing.
 
 ---
 
