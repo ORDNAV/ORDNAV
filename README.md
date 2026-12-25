@@ -51,7 +51,10 @@ actually run in the field.
 |--------|------------|
 | [**math-physics-notes**](https://github.com/ORDNAV/math-physics-notes) | Courses and notes, including the interactive course *Harness Engineering and GPU Computing* (23 modules, 10 labs), plus proof techniques, groups and Lie theory, and variational methods. |
 | [**tufutfem-mx**](https://github.com/ORDNAV/tufutfem-mx) | [Site](https://ordnav.github.io/tufutfem-mx/) for Mexican women's football (Liga MX Femenil): static page on GitHub Pages with news, fixtures, and standings rebuilt on a schedule from free sources. |
+| [**subestacion-digital**](https://github.com/ORDNAV/subestacion-digital) | SCADA simulator of a distribution substation for digital twins: telemetry over the field protocol, MQTT gateway, Docker stack, CI and 154 tests. Source available, all rights reserved. |
+| [**valhalla-map-matching-ops**](https://github.com/ORDNAV/valhalla-map-matching-ops) | Deployment and operations tooling for a Valhalla map-matching and routing service on OpenStreetMap data: Docker stack, watchdog, stress tests and runbooks. |
 | [**cluster-guide**](https://github.com/ORDNAV/cluster-guide) | A practical guide to building a 3-node home compute cluster. |
+| [**piguard**](https://github.com/ORDNAV/piguard) | Architecture of a network security node on a Raspberry Pi 5 working as a transparent Ethernet bridge. |
 
 ### 🛠️ Tech I reach for
 
