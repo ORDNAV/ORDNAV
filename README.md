@@ -50,6 +50,7 @@ actually run in the field.
 | Repository | What it is |
 |--------|------------|
 | [**math-physics-notes**](https://github.com/ORDNAV/math-physics-notes) | Courses and notes, including the interactive course *Harness Engineering and GPU Computing* (23 modules, 10 labs), plus proof techniques, groups and Lie theory, and variational methods. |
+| [**jax-train-harness**](https://github.com/ORDNAV/jax-train-harness) | Fault-tolerant training harness for JAX: atomic checkpoints, bit-exact resume after a crash, and a job queue whose workers recover each other's jobs. Demo: a neural ODE that learns the Morris-Lecar neuron model. |
 | [**tufutfem-mx**](https://github.com/ORDNAV/tufutfem-mx) | [Site](https://ordnav.github.io/tufutfem-mx/) for Mexican women's football (Liga MX Femenil): static page on GitHub Pages with news, fixtures, and standings rebuilt on a schedule from free sources. |
 | [**subestacion-digital**](https://github.com/ORDNAV/subestacion-digital) | SCADA simulator of a distribution substation for digital twins: telemetry over the field protocol, MQTT gateway, Docker stack, CI and 154 tests. Source available, all rights reserved. |
 | [**valhalla-map-matching-ops**](https://github.com/ORDNAV/valhalla-map-matching-ops) | Deployment and operations tooling for a Valhalla map-matching and routing service on OpenStreetMap data: Docker stack, watchdog, stress tests and runbooks. |
